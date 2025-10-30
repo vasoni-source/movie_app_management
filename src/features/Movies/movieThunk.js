@@ -11,7 +11,7 @@ export const getMovies = createAsyncThunk('movies',async()=>{
         Accept: "application/json",
       },
       });
-     
+      
       console.log("response from api ",res.data);
       // const stringifiedArray = JSON.stringify(res.data);
       // localStorage.setItem("movies",stringifiedArray);

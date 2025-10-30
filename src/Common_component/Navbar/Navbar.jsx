@@ -16,7 +16,7 @@ export default function Navbar() {
     console.log("serched movies from navbar",filteredMovies)
     dispatch(searchedMovie(filteredMovies));
   };
-  const handelChange = (e) => {
+  const handelChange = (e) => { 
     setSearchMovie(e.target.value);
   };
   return (
